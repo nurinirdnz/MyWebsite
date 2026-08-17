@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NURIN | AI Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <!-- div.header__inner -->
+      <!-- naming of variable use snake case rule which seperate words with double underscores -->
+      <div class="header__inner max container">
+        <a href="#home" class="header__logo">
+          <img
+            src="./images/1625048.png"
+            class="header__logo__img"
+            alt="logo"
+          />
+          <span class="header__logo__title">Nurin</span>
+        </a>
+        <!-- call checkbox : open and close menu later by checking or unchecking it-->
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="header__checkbox"
+          aria-hidden="true"
+        />
+        <!-- the label below doesnt have any effects on itself byt when wrap with other tag, it increases the clickable area of those tags-->
+        <label
+          for="nav-toggle"
+          class="header__toggle"
+          aria-label="menu open close"
+        >
+          <!-- we have 2 label icons: -->
+          <span class="header__icon header__icon--open" aria-hidden="true">
+            <!-- it will be great to add a hamburger menu, but i cant be use w keyboard, replace it with '=' symbol instead-->=</span
+          >
+          <span class="header__icon header__icon-close" aria-hidden="true"
+            >x</span
+          >
+        </label>
+        <!-- nav.header__nav -->
+        <nav class="header__nav">
+          <!-- ul.header__menu -->
+          <ul class="header__menu">
+            <li><a href="#home" class="header__menu__item active">home</a></li>
+            <li>
+              <a href="#about" class="header__menu__item active"
+                >self introduction</a
+              >
+            </li>
+            <li>
+              <a href="#skills" class="header__menu__item active">skills</a>
+            </li>
+            <li>
+              <a href="#work" class="header__menu__item active">portfolio</a>
+            </li>
+            <li>
+              <a href="#license" class="header__menu__item active"
+                >certifications</a
+              >
+            </li>
+            <li>
+              <a href="#contact" class="header__menu__item active"
+                >contact information</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <!-- max container: wraps everything & specifies the size-->
+    </header>
+  </body>
+</html>
