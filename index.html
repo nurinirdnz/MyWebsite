@@ -6,6 +6,7 @@
     <title>NURIN | AI Developer Portfolio</title>
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
     <header class="header">
       <!-- div.header__inner -->
@@ -19,6 +20,7 @@
           />
           <span class="header__logo__title">Nurin</span>
         </a>
+
         <!-- call checkbox : open and close menu later by checking or unchecking it-->
         <input
           type="checkbox"
@@ -26,6 +28,7 @@
           class="header__checkbox"
           aria-hidden="true"
         />
+
         <!-- the label below doesnt have any effects on itself byt when wrap with other tag, it increases the clickable area of those tags-->
         <label
           for="nav-toggle"
@@ -34,42 +37,176 @@
         >
           <!-- we have 2 label icons: -->
           <span class="header__icon header__icon--open" aria-hidden="true">
-            <!-- it will be great to add a hamburger menu, but i cant be use w keyboard, replace it with '=' symbol instead-->=</span
-          >
-          <span class="header__icon header__icon-close" aria-hidden="true"
-            >x</span
-          >
+            <!-- it will be great to add a hamburger menu, but it cant be use w keyboard, replace it with '=' symbol instead-->
+            =
+          </span>
+
+          <span class="header__icon header__icon-close" aria-hidden="true">
+            x
+          </span>
         </label>
+
         <!-- nav.header__nav -->
         <nav class="header__nav">
           <!-- ul.header__menu -->
           <ul class="header__menu">
-            <li><a href="#home" class="header__menu__item active">home</a></li>
             <li>
-              <a href="#about" class="header__menu__item active"
-                >self introduction</a
-              >
+              <a href="#home" class="header__menu__item active">home</a>
             </li>
+
+            <li>
+              <a href="#about" class="header__menu__item active">
+                self introduction
+              </a>
+            </li>
+
             <li>
               <a href="#skills" class="header__menu__item active">skills</a>
             </li>
+
             <li>
               <a href="#work" class="header__menu__item active">portfolio</a>
             </li>
+
             <li>
-              <a href="#license" class="header__menu__item active"
-                >certifications</a
-              >
+              <a href="#license" class="header__menu__item active">
+                certifications
+              </a>
             </li>
+
             <li>
-              <a href="#contact" class="header__menu__item active"
-                >contact information</a
-              >
+              <a href="#contact" class="header__menu__item active">
+                contact information
+              </a>
             </li>
           </ul>
         </nav>
       </div>
       <!-- max container: wraps everything & specifies the size-->
     </header>
+
+    <main>
+      <!-- section#home.hero -->
+      <section id="home" class="hero">
+        <div class="hero__inner max-container"></div>
+
+        <div class="hero__content">
+          <img src="./images/1625048.png" class="hero avatar" alt="profile" />
+
+          <div class="hero__text">
+            <!-- h2.hero__title -->
+            <h2 class="hero__title">
+              <!-- strong.hero__title--strong -->
+              Hello!! <strong class="hero__title--strong">Nurin</strong>.
+            </h2>
+
+            <!-- p.hero__description -->
+            <p class="hero__description">
+              I am a developer who loves AI and full stack development
+            </p>
+
+            <div class="hero__links">
+              <a href="#contact" class="btn btn--primary">Get in Touch</a>
+              <a href="#work" class="btn btn--outline">Portfolio</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- section#about.section -->
+      <section id="about" class="section setion-about">
+        <div class="max-container">
+          <h2 class="section__title">Self Introduction</h2>
+          <p class="section__desc">About Me</p>
+
+          <div class="about__layout">
+            <img
+              src="./images/1625048.png"
+              alt="Working Together with The Team"
+              class="about__image"
+            />
+          </div>
+
+          <div class="about__content">
+            <p class="about__text">
+              Front-end, Back-end, and Mobile Development. I create services
+              that consider user experience and performance. I'm also very
+              interested in AI and data analysis, and I enjoy learning and
+              applying new technologies.
+            </p>
+
+            <ul class="about__links">
+              <li>
+                <a href="https://github.com/nurinirdnz">Github</a>
+              </li>
+
+              <li>
+                <a href="#work" class="about__links">Portfolio</a>
+              </li>
+
+              <li>
+                <a href="#contact" class="about__links">
+                  Contact Information
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="about__majors">
+          <h3 class="about__majors-title">Main Fields</h3>
+
+          <ul class="majors">
+            <li class="major">
+              <span class="major__icon" aria-hidden="true">FE</span>
+
+              <p class="major__title">Front-end</p>
+
+              <p class="major__desc">HTML, CSS, JavaScript, React</p>
+            </li>
+
+            <li class="major">
+              <span class="major__icon" aria-hidden="true">FE</span>
+
+              <p class="major__title">Mobile</p>
+
+              <p class="major__desc">React Native, Android, Kotlin</p>
+            </li>
+
+            <li class="major">
+              <span class="major__icon" aria-hidden="true">FE</span>
+
+              <p class="major__title">Back-end</p>
+
+              <p class="major__desc">Node.js, FastAPI, Spring</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="about__jobs">
+          <h3 class="about__jobs-title">Experience</h3>
+
+          <ul class="jobs">
+            <li class="job">
+              <img src="./images/1625048.png" alt="Company logo" />
+
+              <div class="job__info">
+                <p class="job__name">I worked as system engineer at XX</p>
+                <p class="job__period">20XX ~ 20XX</p>
+              </div>
+            </li>
+
+            <li class="job">
+              <img src="./images/1625048.png" alt="Company logo" />
+
+              <div class="job__info">
+                <p class="job__name">I worked as platform engineer at XX</p>
+                <p class="job__period">20XX ~ 20XX</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
