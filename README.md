@@ -1,4 +1,4 @@
-# Ryuzy
+# Nurin
 
 This is a personal portfolio website focused on AI and full-stack development.
 
